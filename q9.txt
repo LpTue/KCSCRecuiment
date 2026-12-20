@@ -1,0 +1,26 @@
+Volatility 3 Framework 2.28.2
+
+Last Write Time	Hive Offset	Type	Key	Name	Data	Volatile
+
+-	0xd604e5e30000	Key	[NONAME]\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604e5e3c000	Key	\REGISTRY\MACHINE\SYSTEM\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604e5e70000	Key	\REGISTRY\MACHINE\HARDWARE\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604e6660000	Key	\SystemRoot\System32\Config\SOFTWARE\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604e65ec000	Key	\Device\HarddiskVolume1\EFI\Microsoft\Boot\BCD\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604ebfdb000	Key	\SystemRoot\System32\Config\SECURITY\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604ec00d000	Key	\SystemRoot\System32\Config\SAM\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+2026-11-16 08:00:45.000000 UTC	0xd604ebfa3000	REG_SZ	\??\C:\Windows\ServiceProfiles\NetworkService\NTUSER.DAT\SOFTWARE\Microsoft\Windows\CurrentVersion\Run	OneDriveSetup	C:\Windows\SysWOW64\OneDriveSetup.exe /thfirstsetup	False
+-	0xd604ec0a6000	Key	\SystemRoot\System32\Config\BBI\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+2026-11-16 08:00:45.000000 UTC	0xd604ec0b6000	REG_SZ	\??\C:\Windows\ServiceProfiles\LocalService\NTUSER.DAT\SOFTWARE\Microsoft\Windows\CurrentVersion\Run	OneDriveSetup	C:\Windows\SysWOW64\OneDriveSetup.exe /thfirstsetup	False
+-	0xd604ece48000	Key	\??\C:\Windows\AppCompat\Programs\Amcache.hve\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+2026-11-17 01:26:08.000000 UTC	0xd604ed6cf000	REG_SZ	\??\C:\Users\KanroRikaKemem\ntuser.dat\SOFTWARE\Microsoft\Windows\CurrentVersion\Run	OneDrive	"C:\Users\KanroRikaKemem\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background	False
+2026-11-17 01:26:08.000000 UTC	0xd604ed6cf000	REG_SZ	\??\C:\Users\KanroRikaKemem\ntuser.dat\SOFTWARE\Microsoft\Windows\CurrentVersion\Run	WindowsUpdateService	C:\Users\KanroRikaKemem\AppData\Roaming\Microsoft\Windows\updateservice.exe	False
+-	0xd604ed6dd000	Key	\??\C:\Users\KanroRikaKemem\AppData\Local\Microsoft\Windows\UsrClass.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604edc27000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.ShellExperienceHost_10.0.14393.0_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604ede4a000	Key	\??\C:\Users\KanroRikaKemem\AppData\Local\Packages\Microsoft.Windows.ShellExperienceHost_cw5n1h2txyewy\Settings\settings.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604ec8ad000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.SkypeApp_11.4.86.0_x64__kzf8qxf38zg5c\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604ecc46000	Key	\??\C:\Users\KanroRikaKemem\AppData\Local\Packages\Microsoft.SkypeApp_kzf8qxf38zg5c\Settings\settings.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604ecc3b000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.Cortana_1.7.0.14393_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604eda43000	Key	\??\C:\Users\KanroRikaKemem\AppData\Local\Packages\Microsoft.Windows.Cortana_cw5n1h2txyewy\Settings\settings.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604eae04000	Key	\??\C:\Windows\System32\config\COMPONENTS\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xd604f0c31000	Key	\??\C:\Windows\System32\SMI\Store\Machine\SCHEMA.DAT\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
